@@ -1,0 +1,36 @@
+{
+  "id": "homeoffice",
+  "name": "Télétravail",
+  "pluginVersion": "0.1.5",
+  "description": {
+    "fr_FR": "Gestion simple des statuts de présence professionnelle (Télétravail, Bureau, Congés, Déplacement) par personne et calcul global d'occupation pour automatiser le chauffage, les volets et l'alarme.",
+    "en_US": "Simple management of each person's work status (working from home, office, leave, travel) and a household summary to automate heating, shutters and alarms."
+  },
+  "licence": "AGPL",
+  "author": "MonsieurFlal (avec Copilot en co-auteur)",
+  "require": "4.4",
+  "os": {
+    "min": 11,
+    "max": 13.99
+  },
+  "category": "organization",
+  "hasDependency": false,
+  "hasOwnDeamon": false,
+  "maxDependancyInstallTime": 0,
+  "changelog": "https://monsieurflal.github.io/jeedom_docs/plugin-homeoffice/#language#/changelog",
+  "documentation": "https://monsieurflal.github.io/jeedom_docs/plugin-homeoffice/#language#/",
+  "changelog_beta": "https://monsieurflal.github.io/jeedom_docs/plugin-homeoffice/#language#/changelog_beta",
+  "documentation_beta": "https://monsieurflal.github.io/jeedom_docs/plugin-homeoffice/#language#/",
+  "language": [
+    "fr_FR",
+    "en_US"
+  ],
+  "compatibility": [
+    "smart",
+    "luna",
+    "atlas",
+    "rpi",
+    "docker",
+    "diy"
+  ]
+}
